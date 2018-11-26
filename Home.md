@@ -1,4 +1,4 @@
-![dd](Perihelion/images/logo.PNG )
+![dd](Perihelion/images/logo.PNG)
 
 ![](/img/logo.jpg)
 Welcome to the Perihelion wiki!
