@@ -1,6 +1,6 @@
 
 
-![](Perihelion/img/logo.jpg)
+![](/img/logo.jpg)
 Welcome to the Perihelion wiki!
 
 ### Intodaction
