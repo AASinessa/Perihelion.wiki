@@ -1,8 +1,10 @@
+
+
 ![](Perihelion/img/logo.jpg)
 Welcome to the Perihelion wiki!
 
-### Perihelion
-
+### Intodaction
 
 The project was creating for cripto valutes. 
 
+Visit the **[BIDITEX](http://biditex.com/) ** to all possibilities.
