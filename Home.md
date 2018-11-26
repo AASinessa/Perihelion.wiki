@@ -1,4 +1,4 @@
-![ss](/img/logo.JPG)
+![](Perihelion/img/logo.jpg)
 Welcome to the Perihelion wiki!
 
 ### Perihelion
