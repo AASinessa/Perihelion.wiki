@@ -1,4 +1,4 @@
-![ddddd](/AASinessa/Perihelion/blob/master/images/logo.JPG)
+![biditex_logo](/AASinessa/Perihelion/blob/master/images/logo.JPG)
 
 Welcome to the Perihelion wiki!
 
