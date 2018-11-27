@@ -38,4 +38,6 @@
          * [Texs For View](https://github.com/aasinessa/perihelion/wiki/models%3A-TexForView)
          * [Trade](https://github.com/aasinessa/perihelion/wiki/models%3A-Trade)
          * [User](https://github.com/aasinessa/perihelion/wiki/models%3A-User)
+     * [Models](https://github.com/aasinessa/perihelion/wiki/Models)
+         * [Admin](https://github.com/aasinessa/perihelion/wiki/models%3A-Admin)
      
