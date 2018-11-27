@@ -1,6 +1,6 @@
 ![dd](Perihelion/images/logo.PNG)
 
-![ww]( Perihelion/images/logo.PNG )
+![ww](/images/logo.PNG )
 
 ![ddd](Perihelion/logo.PNG )
 Welcome to the Perihelion wiki!
