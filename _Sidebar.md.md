@@ -56,4 +56,5 @@
          * [Helpers](https://github.com/aasinessa/perihelion/wiki/Web%3A-Helpers)   
          * [Hubs](https://github.com/aasinessa/perihelion/wiki/Web%3A-Hubs)     
          * [Model Validations](https://github.com/aasinessa/perihelion/wiki/Web%3A-ModelValidation)    
-         * [Security](https://github.com/aasinessa/perihelion/wiki/Web%3A-Security)         
+         * [Security](https://github.com/aasinessa/perihelion/wiki/Web%3A-Security)
+    * [Admin](https://github.com/aasinessa/perihelion/wiki/Admin)
