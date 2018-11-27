@@ -21,4 +21,6 @@
          * [Support](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-support)
          * [Trade](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-Trade)
          * [User](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-User)
+    * [Data Access Layer](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer)
+         * [Balance](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-Balance)
          
