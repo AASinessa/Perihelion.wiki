@@ -17,7 +17,7 @@ public abstract string SendToAddress(string address, decimal amount);
 public abstract bool IsWithdrawDone(string transactionId);
 ````   
 
-Besides them this part of the project is included **_IConFactory_** interface and **_CoinFactory _**class.   
+Besides them this part of the project is included **_IConFactory_** interface and **_CoinFactory _** class.   
 
 IConFactory has this functions...   
 
