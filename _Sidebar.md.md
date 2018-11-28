@@ -1,5 +1,5 @@
 
-* [Home](https://github.com/aasinessa/perihelion/wiki/home)
+*** [Home](https://github.com/aasinessa/perihelion/wiki/home)**
 * [Architecture](https://github.com/aasinessa/perihelion/wiki/Architecture)
     * [Business Logic](https://github.com/aasinessa/perihelion/wiki/businessLogic)
          * [Balance](https://github.com/aasinessa/perihelion/wiki/businessLogic%3A-Balance)
