@@ -1,6 +1,6 @@
 ## Balance
 ***
-This part is contained the IBalance interface and Balance class.
+This part contains the **_IBalance_** interface and **_Balance_** class.
 
 IBalance has this functions...
 ```csharp
