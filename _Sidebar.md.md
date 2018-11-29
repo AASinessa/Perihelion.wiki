@@ -7,6 +7,7 @@
          * [Text](https://github.com/aasinessa/perihelion/wiki/businessLogic%3A-Text)
          * [Trade](https://github.com/aasinessa/perihelion/wiki/businessLogic%3A-Trade)
          * [Web Socket](https://github.com/aasinessa/perihelion/wiki/businessLogic%3A-WebSocket)
+         * [Admin Layer](https://github.com/aasinessa/perihelion/wiki/businessLogic%3A-AdminLayer)
     * ### [Currency Wallet Service](https://github.com/aasinessa/perihelion/wiki/CurrencyWalletService)
     * ### [Data Access Layer](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer)
          * [Balance](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-Balance)
