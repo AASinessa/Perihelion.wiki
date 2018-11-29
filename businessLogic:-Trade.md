@@ -22,7 +22,7 @@ OrderResultEntity AddOrder(OrderEntity order);
 OrderResultEntity MatchOrder(OrderResultEntity order);
 bool AddData(OrderEntity order);
 ````
-Besides of the interface functions implementations has its own functions...
+Besides of the interface functions implementations the Trade has its own functions...
 ````Csharp
 private List<OrderEntity> GetOrders(int? state, int? market, int? coin, int? type, int? user, int? top){...}
 public TradeCoinStatistic GetCoinStatistic(int market, int coin, int range){...}
@@ -42,7 +42,7 @@ List<TradingViewMark> GetMarks(string symbol, string resolution, long from, long
 Task<bool?> AddData(int market, int trade, decimal openPrice, decimal closePrice, decimal lowPrice, decimal highPrice, 
                                                                                            decimal value, DateTime date);
 ````
-Besides of the interface functions implementations has its own function...
+Besides of the interface functions implementations the Graph has its own function...
 
 ````Csharp
 private List<string> GetResolutions(){...}
