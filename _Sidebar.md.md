@@ -17,6 +17,7 @@
          * [Fee](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-Fee)
          * [File](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-file)
          * [Graph](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-graph)
+         * [Group](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-group)
          * [Mail](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-mail)
          * [Role](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-role)
          * [Support](https://github.com/aasinessa/perihelion/wiki/dataAccessLayer%3A-support)
