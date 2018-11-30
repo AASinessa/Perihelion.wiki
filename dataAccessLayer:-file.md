@@ -2,7 +2,7 @@
 (Data Access Layer)
 
 ***
-This part of the project contains the **_File_** class which is implementing the "CRUD".
+This part of the project contains the **_FileRepository_** class which is implementing the "CRUD".
 ```Csharp
 public int? Create(BalanceDbModel model){...} //interface implementation for Create Method
 public bool Delete(BalanceDbModel model, uint id){...} //interface implementation for Delete Method
