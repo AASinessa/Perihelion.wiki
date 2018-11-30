@@ -1,4 +1,4 @@
-## **_BalanceCoin_** 
+## **_Coin_** 
 (Data Access Layer)
 
 ***
