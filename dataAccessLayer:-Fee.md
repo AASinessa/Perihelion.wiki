@@ -2,7 +2,7 @@
 (Data Access Layer)
 
 ***
-This part of the project contains the Fee class which is implementing the "CRUD".
+This part of the project contains the **_Fee_** class which is implementing the "CRUD".
 ```Csharp
 public int? Create(BalanceDbModel model){...} //interface implementation for Create Method
 public bool Delete(BalanceDbModel model, uint id){...} //interface implementation for Delete Method
